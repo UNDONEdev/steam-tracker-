@@ -1,0 +1,58 @@
+{
+  "Risk of Rain 2": {
+    "appid": 632360,
+    "resolved_name": "Risk of Rain 2"
+  },
+  "Hades": {
+    "appid": 1145360,
+    "resolved_name": "Hades"
+  },
+  "Enter the Gungeon": {
+    "appid": 311690,
+    "resolved_name": "Enter the Gungeon"
+  },
+  "Dead Cells": {
+    "appid": 588650,
+    "resolved_name": "Dead Cells"
+  },
+  "Stardew Valley": {
+    "appid": 413150,
+    "resolved_name": "Stardew Valley"
+  },
+  "Oxygen Not Included": {
+    "appid": 457140,
+    "resolved_name": "Oxygen Not Included"
+  },
+  "Factorio": {
+    "appid": 427520,
+    "resolved_name": "Factorio"
+  },
+  "Outer Wilds": {
+    "appid": 753640,
+    "resolved_name": "Outer Wilds"
+  },
+  "Firewatch": {
+    "appid": 383870,
+    "resolved_name": "Firewatch"
+  },
+  "Stray": {
+    "appid": 1332010,
+    "resolved_name": "Stray"
+  },
+  "Hollow Knight": {
+    "appid": 367520,
+    "resolved_name": "Hollow Knight"
+  },
+  "Celeste": {
+    "appid": 504230,
+    "resolved_name": "Celeste"
+  },
+  "Just Shapes & Beats": {
+    "appid": 531510,
+    "resolved_name": "Just Shapes & Beats"
+  },
+  "A Short Hike": {
+    "appid": 1055540,
+    "resolved_name": "A Short Hike"
+  }
+}

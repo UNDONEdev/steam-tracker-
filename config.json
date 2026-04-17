@@ -1,0 +1,55 @@
+{
+  "roguelike": [
+    { "title": "Risk of Rain 2", "min_percentage_off": 60 },
+    { "title": "Hades", "min_percentage_off": 50 },
+    { "title": "Enter the Gungeon", "min_percentage_off": 70 },
+    { "title": "Dead Cells", "min_percentage_off": 50 }
+  ],
+
+  "simulation_management": [
+    { "title": "Stardew Valley", "min_percentage_off": 40 },
+    { "title": "Oxygen Not Included", "min_percentage_off": 60 },
+    { "title": "Factorio", "min_percentage_off": 20 }
+  ],
+
+  "exploration_story": [
+    { "title": "Outer Wilds", "min_percentage_off": 40 },
+    { "title": "Firewatch", "min_percentage_off": 60 },
+    { "title": "Stray", "min_percentage_off": 40 }
+  ],
+
+  "platformer_metroidvania": [
+    { "title": "Hollow Knight", "min_percentage_off": 50 },
+    { "title": "Celeste", "min_percentage_off": 50 }
+  ],
+
+  "creative_music_unique": [
+    { "title": "Just Shapes & Beats", "min_percentage_off": 40 },
+    { "title": "A Short Hike", "min_percentage_off": 30 }
+  ],
+
+  "tracked_games": [
+    { "title": "RimWorld", "min_percentage_off": 40 }
+  ],
+
+  "recommended_4star_games": [
+    { "title": "Slay the Spire", "min_percentage_off": 50 },
+    { "title": "Darkest Dungeon", "min_percentage_off": 60 },
+    { "title": "The Binding of Isaac: Rebirth", "min_percentage_off": 50 },
+    { "title": "Inscryption", "min_percentage_off": 40 },
+    { "title": "Loop Hero", "min_percentage_off": 60 },
+
+    { "title": "Terraria", "min_percentage_off": 50 },
+    { "title": "Satisfactory", "min_percentage_off": 30 },
+    { "title": "Cities: Skylines", "min_percentage_off": 70 },
+
+    { "title": "Disco Elysium", "min_percentage_off": 50 },
+    { "title": "What Remains of Edith Finch", "min_percentage_off": 60 },
+
+    { "title": "Ori and the Blind Forest", "min_percentage_off": 50 },
+    { "title": "Ori and the Will of the Wisps", "min_percentage_off": 50 },
+
+    { "title": "Journey", "min_percentage_off": 50 },
+    { "title": "Gris", "min_percentage_off": 50 }
+  ]
+}
